@@ -1,0 +1,14 @@
+name = "nextcaptha"
+main = "worker/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+DASHBOARD_ORIGIN = "https://maika0301.github.io"
+
+[[durable_objects.bindings]]
+name = "REGISTRY"
+class_name = "Registry"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Registry"]
